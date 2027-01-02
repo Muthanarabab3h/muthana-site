@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://muthana.dev/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/profile.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/world/stage-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/onboardchess/sharp.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/pyramids/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/rum-mirage/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/og-image.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/"/>
@@ -10,6 +16,12 @@
   <url>
     <loc>https://muthana.dev/ar/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/profile.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/world/stage-4.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/onboardchess/sharp.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/pyramids/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/rum-mirage/cover.webp</image:loc></image:image>
+    <image:image><image:loc>https://muthana.dev/media/og-image.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/"/>
@@ -17,6 +29,7 @@
   <url>
     <loc>https://muthana.dev/work/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/og-image.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/work/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/work/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/work/"/>
@@ -24,6 +37,7 @@
   <url>
     <loc>https://muthana.dev/ar/work/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/og-image.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/work/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/work/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/work/"/>
@@ -31,6 +45,7 @@
   <url>
     <loc>https://muthana.dev/pyramids/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/pyramids/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/pyramids/"/>
@@ -38,6 +53,7 @@
   <url>
     <loc>https://muthana.dev/ar/pyramids/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/pyramids/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/pyramids/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/pyramids/"/>
@@ -45,6 +61,7 @@
   <url>
     <loc>https://muthana.dev/onboardchess/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/onboardchess/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/onboardchess/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/onboardchess/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/onboardchess/"/>
@@ -52,6 +69,7 @@
   <url>
     <loc>https://muthana.dev/ar/onboardchess/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/onboardchess/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/onboardchess/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/onboardchess/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/onboardchess/"/>
@@ -59,6 +77,7 @@
   <url>
     <loc>https://muthana.dev/mobile/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/mobile/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/mobile/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/mobile/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/mobile/"/>
@@ -66,6 +85,7 @@
   <url>
     <loc>https://muthana.dev/ar/mobile/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/mobile/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/mobile/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/mobile/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/mobile/"/>
@@ -73,6 +93,7 @@
   <url>
     <loc>https://muthana.dev/cloud-platformer/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/cloud-platformer/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/cloud-platformer/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/cloud-platformer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/cloud-platformer/"/>
@@ -80,6 +101,7 @@
   <url>
     <loc>https://muthana.dev/ar/cloud-platformer/</loc>
     <lastmod>2027-01-02</lastmod>
+    <image:image><image:loc>https://muthana.dev/media/cloud-platformer/cover.webp</image:loc></image:image>
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/cloud-platformer/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/cloud-platformer/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/cloud-platformer/"/>
@@ -87,6 +109,7 @@
   <url>
     <loc>https://muthana.dev/estimate/</loc>
     <lastmod>2027-01-02</lastmod>
+
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/estimate/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/estimate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/estimate/"/>
@@ -94,6 +117,7 @@
   <url>
     <loc>https://muthana.dev/ar/estimate/</loc>
     <lastmod>2027-01-02</lastmod>
+
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/estimate/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/estimate/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/estimate/"/>
@@ -101,6 +125,7 @@
   <url>
     <loc>https://muthana.dev/credits/</loc>
     <lastmod>2027-01-02</lastmod>
+
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/credits/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/credits/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/credits/"/>
@@ -108,6 +133,7 @@
   <url>
     <loc>https://muthana.dev/ar/credits/</loc>
     <lastmod>2027-01-02</lastmod>
+
     <xhtml:link rel="alternate" hreflang="en" href="https://muthana.dev/credits/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://muthana.dev/ar/credits/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://muthana.dev/credits/"/>
